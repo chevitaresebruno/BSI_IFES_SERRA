@@ -1,0 +1,3 @@
+Error Number: 00
+Type: Stupid
+Descption: The error code %d not exist

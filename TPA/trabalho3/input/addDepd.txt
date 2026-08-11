@@ -1,0 +1,3 @@
+addDep Matemática MatemáticaDiscreta
+addDep MatemáticaDiscreta CicloIntencional
+addDep CicloIntencional Matemática

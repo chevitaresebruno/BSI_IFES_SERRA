@@ -1,0 +1,4 @@
+addCurso Matemática 10
+addCurso MatemáticaDiscreta 10
+addCurso Português 10
+addCurso CicloIntencional 10

@@ -1,0 +1,11 @@
+Escreva um programa que implemente o jogo conhecido como pedra, papel, tesoura. Dessa vez, o jogo será disputado entre um usuário humano (jogador) e o computador em N rodadas, onde N é uma constante definida previamente no código (utilizar #define para definição de constante). A cada rodada, o humano escolhe uma opção entre pedra, papel e tesoura e seu programa deve exibir na tela o resultado da partida: humano vence, computador vence, ou empate. Ao final das N rodadas, seu programa deve exibir:
+
+    Número de vitórias do humano
+    Número de vitórias do computador
+    Número de empates
+
+Requisitos:
+
+    Para simular as escolhas do computador, você deve utilizar geração de números aleatórios (função rand()).
+    O computador escolhe a opção pedra com 50% de probabilidade; as demais opções são escolhidas com 25% de probabilidade cada.
+    Crie uma função que gera a jogada do computador seguido a lógica supracitada.

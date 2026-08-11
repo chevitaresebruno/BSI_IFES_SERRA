@@ -1,0 +1,3 @@
+import ./input/addCurso.txt
+import ./input/addDepd.txt
+import ./input/checkError.txt
